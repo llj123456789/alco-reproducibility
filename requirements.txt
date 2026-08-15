@@ -1,0 +1,5 @@
+# The proof-verification scripts use only the Python standard library.
+# These packages are needed only to regenerate the figures.
+numpy
+matplotlib
+

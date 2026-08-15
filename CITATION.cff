@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this verification package, please cite the accompanying article."
+title: "Exact-arithmetic verification for the presentation-cardinality conjecture"
+type: software
+authors:
+  - family-names: "Liu"
+    given-names: "Liangjin"
+    email: "liuliangjin@stu.scu.edu.cn"
+    affiliation: "Sichuan University"
+version: 1.0.0
+date-released: 2026-08-15
+
