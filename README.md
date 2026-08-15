@@ -25,8 +25,7 @@ seed, floating-point comparison, or numerical optimizer is involved.
 
 ## Environment
 
-The recorded run used Windows, Python 3.8.20 from the `CCST` conda
-environment, MinGW-w64 g++ 8.1.0 in C++17 mode, and TeX Live 2025. The proof
+The recorded run used Windows, Python 3.8.20 , MinGW-w64 g++ 8.1.0 in C++17 mode, and TeX Live 2025. The proof
 scripts use only the Python standard library; NumPy and Matplotlib are needed
 only to regenerate the figures.
 
@@ -35,7 +34,6 @@ only to regenerate the figures.
 Run from the repository root in PowerShell:
 
 ```powershell
-conda activate CCST
 python python/verify_hand_tables.py
 python python/verify_full_hand_tables.py
 python python/q0_finite_certificate.py
@@ -52,7 +50,5 @@ For the short Cramer-only audit:
 python python/verify_full_hand_tables.py --cramer-only --verbose
 ```
 
-The two exhaustive shape certificates are the long-running commands. The
-small table and Cramer audits can be run independently.
 
 
