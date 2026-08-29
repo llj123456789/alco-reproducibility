@@ -48,7 +48,6 @@ The recorded run used:
 - Windows
 - Python 3.8.20
 - MinGW-w64 `g++` 8.1.0 in C++17 mode
-- TeX Live 2025
 
 The proof scripts themselves only use the Python standard library.  
 NumPy and Matplotlib are only needed if you want to regenerate the figures.
